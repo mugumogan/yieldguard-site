@@ -31,3 +31,5 @@
 - [Four price flags, not proof of errors](https://yieldguard.health/learn/four-price-flags-not-proof-of-errors/): A whole-file scan of 66 large-hospital price files and 52.9M rate rows; four review flags, not established errors.
 
 - [What 179 hospital price files show when you read all of them](https://yieldguard.health/learn/what-179-hospital-price-files-show/): October 2026 census of 1,282 audited files; 183 findings across 179 files in two mechanical defect patterns.
+
+- [A median without claims](https://yieldguard.health/learn/a-median-without-claims/): October census: 137 finding rows pair a zero claim count with a published median; on the most common template the median equals the negotiated rate digit for digit.
