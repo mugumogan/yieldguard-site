@@ -33,3 +33,5 @@
 - [What 179 hospital price files show when you read all of them](https://yieldguard.health/learn/what-179-hospital-price-files-show/): October 2026 census of 1,282 audited files; 183 findings across 179 files in two mechanical defect patterns.
 
 - [A median without claims](https://yieldguard.health/learn/a-median-without-claims/): October census: 137 finding rows pair a zero claim count with a published median; on the most common template the median equals the negotiated rate digit for digit.
+
+- [Six entries out of 48,741](https://yieldguard.health/learn/six-entries-out-of-48741/): Stored file #122 review: six confirmed entries of 48,741 applicable (0.012%); 41,187 explained entries tested and excluded.
