@@ -37,3 +37,5 @@
 - [Six entries out of 48,741](https://yieldguard.health/learn/six-entries-out-of-48741/): Stored file #122 review: six confirmed entries of 48,741 applicable (0.012%); 41,187 explained entries tested and excluded.
 
 - [A formula is not an absence explanation](https://yieldguard.health/learn/a-formula-is-not-an-absence-explanation/): The October audit recorded 49 finding rows where a payment-method note took the place of an absence explanation.
+
+- [Finding counts need a denominator](https://yieldguard.health/learn/finding-counts-need-a-denominator/): Why hospital price-file findings need the affected count, applicable population, and share, with examples from the stored October 2026 audit.
