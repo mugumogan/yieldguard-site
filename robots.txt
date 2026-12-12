@@ -17,3 +17,5 @@ Sitemap: https://yieldguard.health/sitemap-daily-2026-12-09.xml
 Sitemap: https://yieldguard.health/sitemap-daily-2026-12-10.xml
 
 Sitemap: https://yieldguard.health/sitemap-daily-2026-12-11.xml
+
+Sitemap: https://yieldguard.health/sitemap-daily-2026-12-12.xml
