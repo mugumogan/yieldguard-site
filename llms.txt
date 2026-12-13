@@ -39,3 +39,5 @@
 - [A formula is not an absence explanation](https://yieldguard.health/learn/a-formula-is-not-an-absence-explanation/): The October audit recorded 49 finding rows where a payment-method note took the place of an absence explanation.
 
 - [Finding counts need a denominator](https://yieldguard.health/learn/finding-counts-need-a-denominator/): Why hospital price-file findings need the affected count, applicable population, and share, with examples from the stored October 2026 audit.
+
+- [Findings expire; files republish](https://yieldguard.health/learn/findings-expire-files-republish/): Why hospital price-file findings expire when files republish, and how the recorded file hash and byte size show whether a stored audit finding still stands.
