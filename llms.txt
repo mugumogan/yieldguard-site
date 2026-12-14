@@ -41,3 +41,5 @@
 - [Finding counts need a denominator](https://yieldguard.health/learn/finding-counts-need-a-denominator/): Why hospital price-file findings need the affected count, applicable population, and share, with examples from the stored October 2026 audit.
 
 - [Findings expire; files republish](https://yieldguard.health/learn/findings-expire-files-republish/): Why hospital price-file findings expire when files republish, and how the recorded file hash and byte size show whether a stored audit finding still stands.
+
+- [A link in the footer is not compliance](https://yieldguard.health/learn/a-link-in-the-footer-is-not-compliance/): 70% of 5,421 US hospital websites have a verifiable price-transparency link; the October file census found 183 confirmed finding rows behind links just like them.
